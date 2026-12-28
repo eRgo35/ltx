@@ -1,3 +1,26 @@
+<p align="center">
+  <img src="docs/images/readme/hero.svg" width="100%" alt="ltx: LaTeX projects from the command line. ltx new my-thesis with the thesis template and ltx build produce the PDF pages shown.">
+</p>
+
+<p align="center">
+  <a href="https://github.com/eRgo35/ltx/releases/latest"><img src="https://img.shields.io/github/v/release/eRgo35/ltx" alt="Latest release"></a>
+  <a href="https://github.com/eRgo35/ltx/actions/workflows/ci.yml"><img src="https://github.com/eRgo35/ltx/actions/workflows/ci.yml/badge.svg?branch=main" alt="CI"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-1F4FA3" alt="MIT license"></a>
+</p>
+
+<p align="center">
+  <a href="#installation"><b>Installation</b></a> ·
+  <a href="#usage">Usage</a> ·
+  <a href="#features">Features</a> ·
+  <a href="#how-it-works">How it works</a>
+</p>
+
+<p align="center">
+  <img src="docs/images/readme/error.svg" width="100%" alt="Output of ltx build with a mistake in the source: error, undefined control sequence, at main.tex line 26, with the wrong command underlined">
+</p>
+
+<p align="center"><sub>Output of <code>ltx build</code> with a mistake on line 26. The pages above come from the <code>thesis</code> template.</sub></p>
+
 # ltx
 
 A command-line tool for managing LaTeX projects
@@ -17,6 +40,12 @@ A command-line tool for managing LaTeX projects
 - **Doctor**: `ltx doctor` checks the configured engines, git and `ltx.toml`, and prints their versions.
 - **Output directory**: New projects write the PDF and intermediate files to `build/` (`output = "build"` in `[document]`); `ltx clean` removes it. Without the key, outputs go to the project root.
 - **Configuration**: Entry file, engines and output directory are set in `ltx.toml` (`--main-file` overrides the entry). Every section is optional.
+
+## How it works
+
+<p align="center">
+  <img src="docs/images/readme/how-it-works.svg" width="100%" alt="ltx new creates a project from a template. You write in main.tex and chapters. ltx watch runs xelatex and biber on every save and points errors to the file and line. The PDF lands in build and opens with ltx run.">
+</p>
 
 ## Installation
 
